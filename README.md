@@ -11,7 +11,7 @@
 
 A menu bar app for long jobs and long lunches. It keeps your Mac awake for 1, 2, 4 or 8 hours, until the end of your day, or until you turn it off. When you step away it dims every screen, and each returns to its own level when you press a key or move the pointer.
 
-Two extras are off until you turn them on: looking active in chat apps, and working on with a MacBook's lid closed.
+Two extras are off until you turn them on: looking active in chat apps, and carrying on with a MacBook's lid closed.
 
 <p align="center">
   <picture>
@@ -52,7 +52,7 @@ It needs the Accessibility permission, which newer versions of macOS call Device
 
 ## With the lid closed
 
-For MacBooks, and off until you set it up. While Restless is on, you can close the lid and the Mac works on, even on battery and without a monitor. The screen turns off and locks as it does in sleep, and a short sound tells you the Mac is still awake.
+For MacBooks, and off until you set it up. While Restless is on, you can close the lid and the Mac keeps working, even on battery and without a monitor. The screen turns off and locks as it does in sleep, and a short sound tells you the Mac is still awake.
 
 The Mac goes to sleep by itself if it gets hot, or if the battery falls below 10% or your own higher limit. An awake Mac still needs air: do not put it in a closed bag.
 
