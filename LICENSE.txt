@@ -1,0 +1,122 @@
+RESTLESS LICENSE
+Version 3, 24 December 2026                                          (Wersja polska poniżej)
+
+Restless is © 2025–2026 Reliable Solutions, Poland ("we"). Contact: support@reliably.software
+By using Restless you accept this license.
+
+1. Free for everyone
+You may install and use Restless free of charge on any number of Macs, at home and at work. An
+employer, a school or another organization may install it on the Macs that its employees,
+contractors, students or members use.
+
+2. What you may not do
+You may not sell, rent or publish copies of Restless, ship it with another product, change it, or
+remove its copyright and license notices. You may keep backup copies, and you are welcome to link to
+our download page. Rights that the law gives you and that no contract can take away stay yours, such
+as making a backup, studying how the program works, and decompiling it where interoperability
+requires that.
+
+3. Look Active
+Look Active keeps chat apps from showing you as away, and keeps the Mac from locking itself. Whether
+you may use it at your workplace is between you and your employer. Lock the Mac yourself when other
+people can reach it.
+
+4. New versions
+We may change Restless, release new versions or stop releasing them. You may keep using a version you
+have under the license it came with.
+
+5. No warranty
+Restless is provided as is. We do not promise that it suits a particular purpose or works with
+every Mac, monitor and version of macOS.
+
+6. Liability
+As far as the law allows, we are not liable for damage that results from using Restless. This does
+not limit liability for damage caused intentionally, for death or personal injury, or under product
+liability law. Nor does it limit the rights you have as a consumer.
+
+7. End of the license
+If you break this license and do not put that right within 14 days of our asking you to, it ends. You
+must then stop using Restless and delete your copies.
+
+8. Law and language
+Polish law applies. If you are a consumer, you also keep the protection that the mandatory law of the
+country you live in gives you. The English and Polish texts are meant to say the same. If they
+differ, the Polish text prevails for users in Poland and the English text for everyone else.
+
+--------------------------------------------------------------------------------------------------
+
+LICENCJA RESTLESS
+Wersja 3, 24 grudnia 2026
+
+Restless: © 2025–2026 Reliable Solutions, Polska („my”). Kontakt: support@reliably.software
+Używanie Restless oznacza akceptację tej licencji.
+
+1. Bezpłatnie dla wszystkich
+Restless można bezpłatnie instalować na dowolnej liczbie komputerów Mac i używać go prywatnie oraz
+w pracy. Pracodawca, szkoła lub inna organizacja może instalować go na komputerach Mac, z których
+korzystają jej pracownicy, współpracownicy, uczniowie lub członkowie.
+
+2. Czego nie wolno
+Nie wolno sprzedawać, wynajmować ani publikować kopii Restless, dołączać go do innych produktów,
+zmieniać go ani usuwać z niego informacji prawnych. Można robić kopie zapasowe i podawać link do naszej
+strony pobierania. Licencja nie ogranicza praw, których zgodnie z przepisami nie można wyłączyć umową,
+takich jak sporządzenie kopii zapasowej, badanie działania programu oraz dekompilacja niezbędna do
+osiągnięcia współdziałania z innymi programami.
+
+3. Look Active
+Funkcja Look Active sprawia, że komunikatory nie pokazują nieobecności, a Mac nie blokuje się sam.
+To, czy wolno jej używać w miejscu pracy, jest sprawą między osobą używającą programu a jej
+pracodawcą. Gdy do komputera mają dostęp inne osoby, trzeba go zablokować samodzielnie.
+
+4. Nowe wersje
+Możemy zmieniać Restless, wydawać nowe wersje lub zaprzestać ich wydawania. Posiadanej wersji można
+nadal używać na warunkach licencji, z którą została wydana.
+
+5. Brak gwarancji
+Restless jest udostępniany w takim stanie, w jakim jest. Nie zapewniamy, że nadaje się do określonego
+celu ani że działa z każdym komputerem Mac, każdym monitorem i każdą wersją systemu macOS.
+
+6. Odpowiedzialność
+W granicach dozwolonych przez prawo nie odpowiadamy za szkody wynikłe z używania Restless. Nie
+ogranicza to odpowiedzialności za szkodę wyrządzoną umyślnie, za szkodę na osobie ani za produkt
+niebezpieczny lub wadliwy. Nie ogranicza też praw konsumenta.
+
+7. Wygaśnięcie licencji
+Jeżeli naruszenie licencji nie zostanie usunięte w ciągu 14 dni od naszego wezwania, licencja wygasa.
+Należy wtedy zaprzestać używania Restless i usunąć jego kopie.
+
+8. Prawo i język
+Stosuje się prawo polskie. Konsument zachowuje też ochronę wynikającą z bezwzględnie obowiązujących
+przepisów państwa, w którym mieszka. Wersje angielska i polska mają mieć tę samą treść. W razie
+różnic wersja polska rozstrzyga w Polsce, a angielska poza nią.
+
+--------------------------------------------------------------------------------------------------
+
+THIRD-PARTY SOFTWARE
+
+MonitorControl, https://github.com/MonitorControl/MonitorControl
+Copyright © MonitorControl. @JoniVR, @theOneyouseek, @waydabber and others
+Used for controlling external monitors: the DDC/CI packets and timing on Apple silicon, and the
+matching of monitors to their connections. MonitorControl does not endorse Restless. Its license:
+
+MIT License
+
+Copyright © 2017
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
