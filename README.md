@@ -9,9 +9,7 @@
 
 **Get your Mac working overtime, while saving energy.**
 
-A menu bar app for long jobs and long lunches. It keeps your Mac awake for 1, 2, 4 or 8 hours, until the end of your day, or until you turn it off. When you step away it dims every screen, and each returns to its own level when you press a key or move the pointer.
-
-Two extras are off until you turn them on: looking active in chat apps, and carrying on with a MacBook's lid closed.
+A menu bar app for long jobs and long lunches. It keeps your Mac awake, dims the screens when you step away, and can carry on with a MacBook's lid closed.
 
 <p align="center">
   <picture>
@@ -19,6 +17,15 @@ Two extras are off until you turn them on: looking active in chat apps, and carr
     <img src="images/menu-light.png" width="380" alt="The top of the Restless menu: Awake, with buttons for no end, 1, 2, 4 and 8 hours and until the end of the day">
   </picture>
 </p>
+
+## What it does
+
+- Keeps the Mac awake for 1, 2, 4 or 8 hours, until the end of your day, or until you turn it off
+- Dims every screen when you step away, and returns each to its own level when you press a key or move the pointer
+- Carries on with the lid closed, once you set it up, even on battery and without a monitor
+- Pauses when the battery runs low, so that the Mac can sleep
+- Shows which other apps are keeping the Mac awake
+- Look Active, off until you turn it on: chat apps do not show you as away
 
 ## Install
 
@@ -40,15 +47,9 @@ Restless makes no network connections and collects nothing. To tell whether you 
 
 Screens dim after 10 minutes without you, or after the time you set. With a video, a call or a game in front, you do not count as away.
 
-On battery, Restless pauses below 10% so that the Mac can sleep. You can change that limit. It also shows which other apps are keeping the Mac awake.
+On battery, Restless pauses below 10%. You can change that limit.
 
 On Intel Macs, monitors not made by Apple get a darker picture instead of a dimmer backlight.
-
-## Look Active
-
-Off until you turn it on. While you are away it moves the pointer a tiny step and back, so chat apps keep showing you as active. The screens still dim, but they do not turn off and the Mac does not lock itself, so lock it when others can reach it. Whether you may use it at work is between you and your employer.
-
-It needs the Accessibility permission, which newer versions of macOS call Device Control and Data Access. Restless uses it to move the pointer and, if you set up the closed lid, to find the right switch in System Settings.
 
 ## With the lid closed
 
@@ -57,6 +58,14 @@ For MacBooks, and off until you set it up. While Restless is on, you can close t
 The Mac goes to sleep by itself if it gets hot, or if the battery falls below 10% or your own higher limit. An awake Mac still needs air: do not put it in a closed bag.
 
 macOS allows this only through a helper with administrator rights, so you approve it once in System Settings with an administrator's password. All the helper can do is switch sleep off and back on. Normal sleep returns when Restless is turned off, quits, crashes or hangs.
+
+## Permissions
+
+Keeping the Mac awake and dimming need none. The closed lid needs the administrator's approval described above.
+
+Look Active needs Accessibility, which newer versions of macOS call Device Control and Data Access, because it moves the pointer a tiny step and back while you are away. With it on, the screens still dim, but they do not turn off and the Mac does not lock itself, so lock it when others can reach it.
+
+If Accessibility is already allowed when you set up the closed lid, Restless also uses it to find the right switch in System Settings.
 
 ## Uninstall
 
@@ -79,4 +88,4 @@ The full terms are in [LICENSE.txt](LICENSE.txt), in English and Polish. The sou
 
 ---
 
-© 2025–2026 Reliable Solutions, Poland. Controlling external monitors uses code from [MonitorControl](https://github.com/MonitorControl/MonitorControl) under the MIT license. Mac and macOS are trademarks of Apple Inc. Restless is not affiliated with Apple, MonitorControl or the makers of any chat app.
+© 2025–2026 Reliable Solutions, Poland. Controlling external monitors uses code from [MonitorControl](https://github.com/MonitorControl/MonitorControl) under the MIT license. Mac and macOS are trademarks of Apple Inc. Restless is not affiliated with Apple or MonitorControl.
